@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme{
+--color-gradient-primary: #BBF7D0 ;
+--color-gradient-secundary: #BFDBFE ;
+--color-secundary: #EAB308:
+}
+
+*{
+  font-family: 'poppins', sans-serif; 
+  
+}
